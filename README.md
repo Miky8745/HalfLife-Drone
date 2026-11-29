@@ -64,6 +64,14 @@ And here's a nice render of the frame.
 
 Here's the BOM as a csv: [BOM.csv](/BOM.csv)
 
+## BOM for week 2
+| Item | Qty | Price | Funded by |
+| - | - | - | - |
+M3 screws | 2 | ~$1.10 | Me
+M2 screws | 16 | ~$4.80 | Me
+3D print | 1 | ~$2.00 | Me
+**Total** | | ~$7.90 | Me
+
 ## Structure
  - `esp_extension/` - KiCad files (including production files under `esp_extension/production`)
  - `motor_test/` - A quick test with an AI generated script for driving the coreless motor
